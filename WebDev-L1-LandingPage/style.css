@@ -35,8 +35,8 @@ nav{ background-color: #d8dae2; position: sticky; top: 0; z-index: 1000; }
 
 #learn-more:hover{ border: 0.06rem solid transparent; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); }
 
-.about-section{ display: grid; grid-template-columns: repeat(11, 1fr); grid-template-rows: auto auto; grid-row-gap: 2rem; 
-                margin: 6rem 2rem; border: 1px solid; align-items: center;}
+.about-section{ display: grid; grid-template-columns: repeat(11, 1fr); grid-template-rows: auto auto; 
+                margin: 6rem 1.2rem; border: 1px solid; align-items: center;}
 .about-title{ grid-column: 1 / 12; text-align: center; font-size: 2.5rem; border: 1px solid; color: blue;
             font: bold 2.5rem "Times New Roman";}
 .image-div{ grid-column: 6 / 11; grid-row: 2; border: 1px solid red; overflow: hidden; max-height: 70%; }
@@ -45,8 +45,25 @@ nav{ background-color: #d8dae2; position: sticky; top: 0; z-index: 1000; }
 .about-text-div{ grid-column: 2 / 7; grid-row: 2; background: #d8dae2be; padding: 2rem; margin-top: 7rem; z-index: 2; 
                  border: 1px solid blue;}
 
-#about-text{ font: 1.2rem Verdana, Geneva, Tahoma, sans-serif; color: midnightblue; word-spacing: 0.5rem; line-height: 1.5;}
+#about-text{ font: 1.2rem Verdana, Geneva, Tahoma, sans-serif; color: rgb(48, 25, 112); word-spacing: 0.5rem; line-height: 1.5;}
 .about-text-div h2{ margin-bottom: 2rem; width: fit-content; color: blue; border-bottom: 3px solid midnightblue; }
+.services-section{ background-color: #d8dae2; margin-inline: 1.2rem; padding: 1rem; border-radius: 0.6rem;}
+#services-heading{ text-align: center; background: linear-gradient(to right, blue, rgb(0, 204, 255));
+                    -webkit-background-clip: text; background-clip: text; color: transparent;
+                 font: bold 2.5rem "Times New Roman";}
+#services-support-text{ text-align: center; margin: 1rem 0; color: midnightblue; font: 1.2rem Verdana, Geneva, Tahoma, sans-serif;}
+.services-container{ display: flex; flex-wrap: wrap; justify-content: center;}
+.service-item{ background-color: white; margin: 1rem; border-radius: 0.6rem; max-width: 20%;
+                box-shadow: 0 0.5rem 1rem rgb(162, 162, 177); transition: 1s; }
+.service-item:hover{ scale: 1.05; }
+.service-icon{ display: block; max-width: 50%; padding: 1rem; border: 1px solid; margin: 1rem auto;}
+.service-icon i{ font-size: 2rem; color: rgb(0, 0, 255); background: linear-gradient(to right, blue, rgb(0, 204, 255));
+                 -webkit-background-clip: text; background-clip: text; color: transparent; text-align: center; display: block; margin-inline: auto;}
+.service-item h3, .service-item p{ text-align: center; margin: 2rem; }
+.service-item h3{ color: midnightblue; font-size: 1.5rem;}
+.service-item p{ font: normal 1rem Verdana, Geneva, Tahoma, sans-serif; color: rgb(48, 25, 112); word-spacing: 0.2rem; line-height: 1.5;}
+#view-projects{ max-width: 50%; margin: 1rem auto; padding: 0.8rem; border: 1px solid; background: linear-gradient(to right, blue, rgb(0, 204, 255));}
+#view-projects a{  color: white; text-decoration: none; font-size: 1rem; display: block; text-align: center;}
 
 @media screen and (max-width: 1024px){
     .logo{ max-width: 20%;}
