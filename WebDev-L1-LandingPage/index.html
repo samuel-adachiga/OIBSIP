@@ -97,21 +97,29 @@
                 </div>
             </section>
             
-            <section class="contact section">
-                <h3>Get In Touch With Us</h3>
-                <div id="email-div">
-                    <p>Email Us:</p>
-                    <a href="mailto: samueladachiga34@gmail.com">Click Here</a>
+            <section class="contact-section">
+                <div class="contact-writings">
+                    <p id="get-in-touch" >Get In Touch</p>
+                    <p id="contact-heading">Have a project in mind?</p>
+                    <p id="supporting-text">We would love to hear from you. Send us a message and we will get back to you shortly.</p>
+                    <p class="contact-info"><i class="fa-solid fa-envelope"></i> samueladachiga34@gmail.com</p>
+                    <p class="contact-info"><i class="fa-solid fa-phone"></i> +233 59 629 4641</p>
+                    <p class="contact-info"><i class="fa-solid fa-location-dot"></i> Kumasi, Ghana</p>
                 </div>
-                <div id="linkedIn-div">
-                    <p>LinkedIn:</p>
-                    <a href="#">Click Here</a>
-                </div>
-                <div id="call-div">
-                    <p>WhatsApp:</p>
-                    <a href="#">Click Here</a>
-                </div>
-                
+                <div class="send-message">
+                    <p>Send us a message</p>
+                    <input type="text" name="client-name" placeholder="Your Name">
+                    <input type="email" name="client-email" placeholder="Your Email">
+                    <select name="service" id="service" required>
+                        <option value="" disabled selected hidden>Select a service</option>
+                        <option value="web-dev">Web Development</option>
+                        <option value="mobile">Mobile Development</option>
+                        <option value="ui/ux">UI / UX Design</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                    </select>
+                    <textarea name="message" id="message" placeholder="Your Message...." rows="10"></textarea>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i>  Send Message</button>
+                </div>             
             </section>
         </main>
         

@@ -65,6 +65,24 @@ nav{ background-color: #d8dae2; position: sticky; top: 0; z-index: 1000; }
 #view-projects{ max-width: 50%; margin: 1rem auto; padding: 0.8rem; border: 1px solid; background: linear-gradient(to right, blue, rgb(0, 204, 255));}
 #view-projects a{  color: white; text-decoration: none; font-size: 1rem; display: block; text-align: center;}
 
+.contact-section{display: flex; flex-wrap: wrap; justify-content: space-evenly; background-image: url("/WebDev-L1-LandingPage/images/img9.png"); background-origin: border-box;background-size: 100% 100%; padding: 2rem;
+                margin: 1.2rem; border-radius: 0.6rem; }
+
+.contact-writings{ max-width: 60%;}
+#get-in-touch{ color: white; background-color: rgba(0, 0, 0, 0.5); padding: 0.5rem 1rem; width: fit-content; border-radius: 0.6rem; margin-bottom: 1rem;}
+#contact-heading{ font: bold clamp(0.5rem, 4vw, 4rem) "Times New Roman"; color: aqua; margin-bottom: 1rem;}
+#supporting-text{ color: white;}
+.contact-info{ color: white;}
+.contact-info i{font-size: 1rem; color: rgb(255, 255, 255); padding: 0.7rem;margin: 0.4rem; border: 1px solid black; background: linear-gradient(to right, blue, rgb(0, 204, 255));
+                border-radius: 50%; }
+
+.send-message{ max-width: 50%; background-color: white; padding: 1rem;}
+.send-message p{ font: bold 1rem verdana; color: black; margin-bottom: 1rem;}
+.send-message input{ display: block; margin-bottom: 1rem; padding: 0.7rem;}
+.send-message select{ display: block;padding: 0.7rem; margin-bottom: 1rem;}
+.send-message textarea{ display: block; margin-bottom: 1rem;}
+.send-message button{ display: block; font-size: 1rem; color: rgb(255, 255, 255); padding: 0.7rem;margin: 0.4rem; background: linear-gradient(to right, blue, rgb(0, 204, 255));}
+.send-message button i{ font-size: 1rem;}
 @media screen and (max-width: 1024px){
     .logo{ max-width: 20%;}
     .hero-section .container ul{ width: 80%;}
