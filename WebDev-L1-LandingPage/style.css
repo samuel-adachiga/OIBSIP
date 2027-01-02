@@ -12,7 +12,7 @@ nav{ background-color: #d8dae2; position: sticky; top: 0; z-index: 1000; }
 .nav-links #btn:hover{ background-color: transparent; color: midnightblue; border: 0.1px solid midnightblue; }
 .hero-section{ background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("/WebDev-L1-LandingPage/images/bg3.jpg");
                 background-size: cover; background-position: center top; background-repeat: no-repeat; background-origin: border-box;background-size: 100vw 100%; min-height: 90dvh; padding: 2%;
-                margin: 1.2rem; border-radius: 0.6rem; }
+                margin: 1rem; border-radius: 0.6rem; }
 
 .hero-section .container ul{ background-color: rgba(255, 255, 255, 0.205); max-width: 50rem; width: 100%; margin-inline: auto; display: flex; 
                             justify-content: center; align-items: center; flex-wrap: wrap; padding: 0.3rem; text-align: center; border-radius: 0.2rem; }
@@ -36,22 +36,23 @@ nav{ background-color: #d8dae2; position: sticky; top: 0; z-index: 1000; }
 #learn-more:hover{ border: 0.06rem solid transparent; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); }
 
 .about-section{ display: grid; grid-template-columns: repeat(11, 1fr); grid-template-rows: auto auto; 
-                margin: 6rem 1.2rem; border: 1px solid; align-items: center;}
-.about-title{ grid-column: 1 / 12; text-align: center; font-size: 2.5rem; border: 1px solid; color: blue;
+                margin: 3rem 1.2rem; border: 1px solid; justify-content: center; align-items: center;}
+.about-title{ grid-column: 1 / 12; text-align: center; border: 1px solid; color: blue;
             font: bold 2.5rem "Times New Roman";}
-.image-div{ grid-column: 6 / 11; grid-row: 2; border: 1px solid red; overflow: hidden; max-height: 70%; }
-#image{ width: 100%; }
+.image-div{ grid-column: 6 / 11; grid-row: 2; border: 1px solid red; overflow: hidden; max-width: 80%; max-height: 80%; margin-top: 4rem;}
+#image{ width: 100%;}
 
-.about-text-div{ grid-column: 2 / 7; grid-row: 2; background: #d8dae2be; padding: 2rem; margin-top: 7rem; z-index: 2; 
-                 border: 1px solid blue;}
+.about-text-div{ grid-column: 2 / 7; grid-row: 2; background: #d8dae2be; padding: 2rem; z-index: 2; min-height: 80%;
+                 border: 1px solid blue; }
 
-#about-text{ font: 1.2rem Verdana, Geneva, Tahoma, sans-serif; color: rgb(48, 25, 112); word-spacing: 0.5rem; line-height: 1.5;}
-.about-text-div h2{ margin-bottom: 2rem; width: fit-content; color: blue; border-bottom: 3px solid midnightblue; }
+#about-text{ font: 1rem Verdana, Geneva, Tahoma, sans-serif; color: rgb(48, 25, 112); word-spacing: 0.5rem; line-height: 1.5;}
+.about-text-div h2{ font: bold 1.4rem Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 2rem; width: fit-content; color: blue; border-bottom: 3px solid midnightblue; }
 .services-section{ background-color: #d8dae2; margin-inline: 1.2rem; padding: 1rem; border-radius: 0.6rem;}
 #services-heading{ text-align: center; background: linear-gradient(to right, blue, rgb(0, 204, 255));
                     -webkit-background-clip: text; background-clip: text; color: transparent;
                  font: bold 2.5rem "Times New Roman";}
-#services-support-text{ text-align: center; margin: 1rem 0; color: midnightblue; font: 1.2rem Verdana, Geneva, Tahoma, sans-serif;}
+
+#services-support-text{ text-align: center; margin: 1rem 0; color: midnightblue; font: 1rem Verdana, Geneva, Tahoma, sans-serif;}
 .services-container{ display: flex; flex-wrap: wrap; justify-content: center;}
 .service-item{ background-color: white; margin: 1rem; border-radius: 0.6rem; max-width: 20%;
                 box-shadow: 0 0.5rem 1rem rgb(162, 162, 177); transition: 1s; }
@@ -69,32 +70,47 @@ nav{ background-color: #d8dae2; position: sticky; top: 0; z-index: 1000; }
                 margin: 1.2rem; border-radius: 0.6rem; }
 
 .contact-writings{ max-width: 60%;}
-#get-in-touch{ color: white; background-color: rgba(0, 0, 0, 0.5); padding: 0.5rem 1rem; width: fit-content; border-radius: 0.6rem; margin-bottom: 1rem;}
-#contact-heading{ font: bold clamp(0.5rem, 4vw, 4rem) "Times New Roman"; color: aqua; margin-bottom: 1rem;}
-#supporting-text{ color: white;}
+#get-in-touch{font: normal 1.3rem "Times New Roman"; color: white; background-color: rgba(0, 0, 0, 0.5); padding: 0.5rem 1rem; width: fit-content; border-radius: 0.6rem; margin-bottom: 1rem;}
+#contact-heading{ font: bold clamp(1rem, 4vw, 4rem) "Times New Roman"; color: aqua; margin-bottom: 1rem;}
+#supporting-text{ color: white; margin-bottom: 2rem;}
 .contact-info{ color: white;}
 .contact-info i{font-size: 1rem; color: rgb(255, 255, 255); padding: 0.7rem;margin: 0.4rem; border: 1px solid black; background: linear-gradient(to right, blue, rgb(0, 204, 255));
                 border-radius: 50%; }
 
-.send-message{ max-width: 50%; background-color: white; padding: 1rem;}
+.send-message{ width: 40%; background-color: white; padding: 1rem; border-radius: 0.6rem;}
 .send-message p{ font: bold 1rem verdana; color: black; margin-bottom: 1rem;}
-.send-message input{ display: block; margin-bottom: 1rem; padding: 0.7rem;}
-.send-message select{ display: block;padding: 0.7rem; margin-bottom: 1rem;}
-.send-message textarea{ display: block; margin-bottom: 1rem;}
-.send-message button{ display: block; font-size: 1rem; color: rgb(255, 255, 255); padding: 0.7rem;margin: 0.4rem; background: linear-gradient(to right, blue, rgb(0, 204, 255));}
+.send-message input{ display: block; margin-bottom: 1rem; padding: 0.7rem; width: 50%; transition: width 0.4s ease-in-out;}
+.send-message input:focus{ border: 2px solid black; width: 100%;}
+.send-message select{ display: block; padding: 0.7rem; margin-bottom: 1rem;}
+.send-message textarea{ display: block; margin-bottom: 1rem; width: 50%; transition: width 0.4s ease-in-out;}
+.send-message textarea:focus { width: 100%;}
+.send-message button{ display: block; font-size: 1rem; color: rgb(255, 255, 255); padding: 0.7rem; margin: 0.4rem 0; background: linear-gradient(to right, blue, rgb(0, 204, 255));}
 .send-message button i{ font-size: 1rem;}
+
 @media screen and (max-width: 1024px){
     .logo{ max-width: 20%;}
     .hero-section .container ul{ width: 80%;}
+    #about-text{ font-size: 0.8rem; }
+    .service-icon i{ font-size: 1.5rem; }
+    .service-icon{ margin: 0.7rem auto;}
+    #view-projects{ max-width: 60%; padding: 0.5rem;}
+
 }
-@media screen and (max-width: 726px){
+@media screen and (max-width: 768px){
     .logo{ max-width: 25%;}
     .hero-section .container ul{ margin-top: 1rem; width: 90%;}
     .hero-section .container ul li{ margin-inline: 1rem;}
     .logo{display: block; max-width: 30%; margin-inline: auto; }
     .nav-links { display: block; padding: 5px 0; width: 100%; text-align: center; border-radius: 0;}
     .hero-section .container #buttons{ max-width: 90%;}
-    .nav-inner{ padding-bottom: 1rem;}
+    .nav-inner{ padding-bottom: 1rem; }
+    .image-div{ grid-column: 7 / 12; grid-row: 2; max-width: 100%; margin-top: 2rem; max-height: 100%;}
+    .about-text-div{ grid-column: 1 / 6; padding: 1rem; min-height: 30%; margin-top: 2rem;}
+    #about-text{ font-size: 0.8rem; }
+    .service-item{ max-width: 45%; }
+    .service-icon i{ font-size: 2rem; }
+    .service-icon{ margin: 1rem auto;}
+    #view-projects{ max-width: 50%; padding: 0.5rem;}
 }
 @media screen and (max-width: 490px){
     .logo{display: block; max-width: 40vw; margin-inline: auto; }
@@ -107,4 +123,15 @@ nav{ background-color: #d8dae2; position: sticky; top: 0; z-index: 1000; }
     .hero-section .container h1{ width: 100%; }
     .hero-section p{ max-width: 80vw; font-size: 0.8rem; }
     .hero-section .container #buttons{ padding: 1.4rem 0 0 0; max-width: 90%;}
+    .about-title{ font: bold 2rem "Times New Roman";}
+    .image-div{ grid-column: 2 / 11; grid-row: 2; max-width: 100%; }
+    #image{ width: 100%;}
+    .about-text-div{ grid-column: 2 / 11; grid-row: 3; padding: 1rem; }
+    #about-text{ font-size: 1rem; }
+    .service-item{ max-width: 90%;}
+    .contact-section{ padding-inline: 1rem;}
+    .contact-writings{ max-width: 100%; margin-bottom: 2rem;}
+    #contact-heading{ font-size: 2rem; }
+    .contact-info i{ padding: 0.4rem;}
+    .send-message{ width: 100%; }
 }
